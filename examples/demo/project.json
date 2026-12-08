@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {"image": "list.png", "say": "This is the members page. Let's add a new person to the book club."},
+    {"image": "list.png", "say": "Click Add member, in the top right corner.", "highlight": [1300, 115, 240, 60], "zoom": 1.8},
+    {"image": "form.png", "say": "Check the email carefully. Reminders go to this address, so one wrong letter means they never arrive.", "highlight": [60, 330, 1480, 85], "zoom": 1.05},
+    {"image": "form.png", "say": "Then click Save, and you're done.", "highlight": [1300, 115, 240, 60], "zoom": 1.8}
+  ]
+}
